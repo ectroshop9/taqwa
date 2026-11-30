@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-black-deep: #100800;
+  --color-black-mid: #1a0d02;
+  --color-black-light: #281300;
+  --color-gold: #f4a51b;
+  --color-gold-light: #ffca55;
+  --color-gold-dark: #a85b08;
+  --color-cream: #ffe9c5;
+  --color-paper: #ffdfb2;
+  --color-brown: #4c2608;
+  --font-sans: Tahoma, Arial, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.goldline {
+  height: 4px;
+  background: linear-gradient(90deg, #a85b08, #ffe08a, #b76a0c, #fff0b2, #9c4e00);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.islamic-ornament {
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 13%, #f4a51b 14% 16%, transparent 17% 25%, #f4a51b 26% 28%, transparent 29%),
+    repeating-conic-gradient(from 0deg, #f4a51b 0 3deg, transparent 3deg 12deg);
+  -webkit-mask-image: radial-gradient(circle, black 0 58%, transparent 60%);
+  mask-image: radial-gradient(circle, black 0 58%, transparent 60%);
+  filter: drop-shadow(0 0 2px #ffbb36);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-black-deep);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
 }
